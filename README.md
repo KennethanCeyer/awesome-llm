@@ -192,6 +192,10 @@ Below are key websites and references used for evaluating and comparing large la
   [https://llm-stats.com/](https://llm-stats.com/)  
   Comparative rankings of leading AI models based on quality, price, and performance.
 
+- **quantized.uk – Local LLM VRAM & Benchmark Reference**  
+  [https://quantized.uk/](https://quantized.uk/)  
+  Free, no-login local LLM deployment advisor, VRAM calculator, and measured vs. estimated tok/s & perplexity reference covering 202 quantized models and 127 GPUs/Macs.
+
 - **Artificial Analysis LLM Leaderboards**  
   [https://artificialanalysis.ai/leaderboards/models](https://artificialanalysis.ai/leaderboards/models)  
   Detailed comparisons across multiple metrics (output speed, latency, context window, etc.).
